@@ -1,0 +1,10 @@
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+matplotlib>=3.8
+fastapi>=0.110
+pydantic>=2.5
+uvicorn>=0.27
+httpx>=0.27
+pytest>=8.0
+statsmodels>=0.14  # reference implementations used in tests

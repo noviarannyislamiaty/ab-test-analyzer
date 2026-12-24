@@ -1,0 +1,68 @@
+{
+  "design": {
+    "alpha": 0.05,
+    "target_power": 0.8,
+    "prop_baseline": 0.1,
+    "prop_mde_rel": 0.1,
+    "n_prop_per_arm": 14751,
+    "mean_mde_sd": 0.1,
+    "n_mean_per_arm": 1571
+  },
+  "ztest_null": {
+    "rejection_rate": 0.04856,
+    "mc_se": 0.0009612692276360458,
+    "sims": 50000,
+    "n_per_arm": 14751
+  },
+  "ztest_alt": {
+    "rejection_rate": 0.80076,
+    "mc_se": 0.0017863002121703954,
+    "sims": 50000,
+    "n_per_arm": 14751
+  },
+  "welch_null": {
+    "rejection_rate": 0.0507,
+    "mc_se": 0.00219384388687983,
+    "sims": 10000,
+    "n_per_arm": 1571
+  },
+  "welch_alt": {
+    "rejection_rate": 0.8067,
+    "mc_se": 0.003948861987965647,
+    "sims": 10000,
+    "n_per_arm": 1571
+  },
+  "welch_null_skewed": {
+    "rejection_rate": 0.0525,
+    "mc_se": 0.002230330692969094,
+    "sims": 10000,
+    "n_per_arm": 1571
+  },
+  "mw_null_skewed": {
+    "rejection_rate": 0.0508,
+    "mc_se": 0.0021958907076628383,
+    "sims": 10000,
+    "n_per_arm": 1571
+  },
+  "cuped_null": {
+    "raw_rejection_rate": 0.0499,
+    "cuped_rejection_rate": 0.0522,
+    "variance_reduction": 0.4898531262032013,
+    "theory_variance_reduction": 0.48999999999999994,
+    "sims": 10000
+  },
+  "cuped_alt": {
+    "raw_rejection_rate": 0.7992,
+    "cuped_rejection_rate": 0.9729,
+    "variance_reduction": 0.48979890023010286,
+    "theory_variance_reduction": 0.48999999999999994,
+    "sims": 10000
+  },
+  "peeking": {
+    "fpr_single_look": 0.05188,
+    "fpr_with_peeking": 0.22188,
+    "looks": 14,
+    "sims": 25000
+  },
+  "runtime_seconds": 12.7
+}
